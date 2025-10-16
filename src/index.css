@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #e3eeff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #333;
+  text-align: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-template-rows: repeat(3, 80px);
+  gap: 8px;
+}
+
+.square {
+  width: 80px;
+  height: 80px;
+  border: none;
+  border-radius: 12px;
+  background-color: #f7f9fc;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #3b82f6;
+  transition: all 0.2s ease-in-out;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.square:hover {
+  background-color: #e1e9ff;
+  transform: scale(1.05);
+}
+
+.square:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.square:nth-child(odd):not(:disabled) {
+  color: #ef4444;
+}
+
+.game-info {
+  min-width: 200px;
+}
+
+.game-info ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.game-info button {
+  width: 100%;
+  background-color: #f7f9fc;
+  border: 1px solid #d0d7ff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.game-info button:hover {
+  background-color: #e1e9ff;
+  border-color: #3b82f6;
+}
